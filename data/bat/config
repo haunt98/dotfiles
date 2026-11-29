@@ -2,3 +2,5 @@
 --style=plain
 --tabs=2
 --squeeze-blank
+--sanitize=auto
+--quiet-empty

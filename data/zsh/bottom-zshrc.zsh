@@ -81,14 +81,6 @@ if command -v fzf &>/dev/null; then
         export FZF_ALT_C_COMMAND="fd --type directory"
     fi
 
-    if command -v bat &>/dev/null; then
-        export FZF_CTRL_T_OPTS="--preview 'bat {}'"
-    fi
-
-    if command -v eza &>/dev/null; then
-        export FZF_ALT_C_OPTS="--preview 'eza --tree --level 1 {}'"
-    fi
-
     source <(fzf --zsh)
 fi
 
