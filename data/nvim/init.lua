@@ -218,7 +218,7 @@ require("lazy").setup({
 		-- https://github.com/lewis6991/gitsigns.nvim
 		{
 			"lewis6991/gitsigns.nvim",
-			commit = "166c03131e6a3528f692dd89f37668d991f17baa",
+			commit = "8ea60d7e3a4379bc1700231d4e5c8869175a6967",
 			config = function()
 				local gitsigns = require("gitsigns")
 				gitsigns.setup({
@@ -314,7 +314,7 @@ require("lazy").setup({
 		-- https://github.com/nvim-mini/mini.nvim
 		{
 			"nvim-mini/mini.nvim",
-			commit = "39334e0f4dec24ef159945067e222318392a65c5",
+			commit = "e20f228837f8c18e5df54305f801d85f18142b73",
 			config = function()
 				-- Text editing
 				-- https://github.com/nvim-mini/mini.nvim/blob/main/doc/mini-ai.txt
