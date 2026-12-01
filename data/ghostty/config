@@ -10,6 +10,8 @@ cursor-style-blink = false
 cursor-click-to-move = true
 mouse-hide-while-typing = true
 
+link-url = false
+
 window-padding-x = 16
 window-padding-y = 16
 window-height = 24
@@ -26,7 +28,7 @@ macos-option-as-alt = true
 macos-auto-secure-input = true
 macos-secure-input-indication = true
 
-bold-is-bright = true
+bold-color = bright
 
 # Inspire from Zellij
 keybind = alt+n=new_split:right
