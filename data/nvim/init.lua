@@ -119,7 +119,7 @@ vim.cmd.packadd("nohlsearch")
 
 -- https://github.com/folke/lazy.nvim
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
-if not (vim.uv or vim.loop).fs_stat(lazypath) then
+if not vim.uv.fs_stat(lazypath) then
 	local lazyrepo = "https://github.com/folke/lazy.nvim.git"
 	local out = vim.fn.system({ "git", "clone", "--filter=blob:none", "--branch=stable", lazyrepo, lazypath })
 	if vim.v.shell_error ~= 0 then
@@ -142,7 +142,6 @@ require("lazy").setup({
 			"catppuccin/nvim",
 			commit = "edefef779ab08ce1a4a404713e3012b0d202bd35",
 			name = "catppuccin",
-			enabled = true,
 			priority = 1000,
 			config = function()
 				require("catppuccin").setup({
@@ -198,7 +197,6 @@ require("lazy").setup({
 					list = {
 						selection = {
 							preselect = false,
-							auto_insert = true,
 						},
 					},
 					menu = {
@@ -206,7 +204,6 @@ require("lazy").setup({
 					},
 					documentation = {
 						auto_show = true,
-						auto_show_delay_ms = 500,
 					},
 				},
 				sources = {
@@ -329,17 +326,17 @@ require("lazy").setup({
 				-- General workflow
 				-- https://github.com/nvim-mini/mini.nvim/blob/main/doc/mini-bracketed.txt
 				require("mini.bracketed").setup({
-					comment = { suffix = "", options = {} },
-					diagnostic = { suffix = "", options = {} },
-					file = { suffix = "", options = {} },
-					indent = { suffix = "", options = {} },
-					jump = { suffix = "", options = {} },
-					location = { suffix = "", options = {} },
-					oldfile = { suffix = "", options = {} },
-					quickfix = { suffix = "", options = {} },
-					undo = { suffix = "", options = {} },
-					window = { suffix = "", options = {} },
-					yank = { suffix = "", options = {} },
+					comment = { suffix = "" },
+					diagnostic = { suffix = "" },
+					file = { suffix = "" },
+					indent = { suffix = "" },
+					jump = { suffix = "" },
+					location = { suffix = "" },
+					oldfile = { suffix = "" },
+					quickfix = { suffix = "" },
+					undo = { suffix = "" },
+					window = { suffix = "" },
+					yank = { suffix = "" },
 				})
 
 				-- My Sofle V2 do not have map `[`, `]` directly
@@ -575,7 +572,6 @@ require("lazy").setup({
 		-- https://github.com/zbirenbaum/copilot.lua
 		{
 			"zbirenbaum/copilot.lua",
-			enabled = true,
 			version = "v3.*",
 			event = "InsertEnter",
 			config = function()
