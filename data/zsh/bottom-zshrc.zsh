@@ -143,6 +143,11 @@ if command -v glab &>/dev/null; then
     export GLAB_SEND_TELEMETRY=false
 fi
 
+# https://github.com/charmbracelet/glow
+if command -v glow &>/dev/null; then
+    alias gl="glow -p"
+fi
+
 # https://github.com/grafana/k6
 if command -v k6 &>/dev/null; then
     export K6_NO_USAGE_REPORT=true

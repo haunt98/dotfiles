@@ -218,7 +218,7 @@ require("lazy").setup({
 		-- https://github.com/lewis6991/gitsigns.nvim
 		{
 			"lewis6991/gitsigns.nvim",
-			commit = "8ea60d7e3a4379bc1700231d4e5c8869175a6967",
+			commit = "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3",
 			config = function()
 				local gitsigns = require("gitsigns")
 				gitsigns.setup({
@@ -288,7 +288,7 @@ require("lazy").setup({
 		-- https://github.com/ibhagwan/fzf-lua
 		{
 			"ibhagwan/fzf-lua",
-			commit = "a3b5e6bebcc604d0286fffa1c4eb05b066a2a198",
+			commit = "a5af21be006e596d144c7eb5ec85df832b994604",
 			config = function()
 				local fzf_lua = require("fzf-lua")
 				fzf_lua.setup({
@@ -439,7 +439,7 @@ require("lazy").setup({
 		-- https://github.com/stevearc/conform.nvim
 		{
 			"stevearc/conform.nvim",
-			commit = "016802de402556da54c36bd7359b441266b01cdd",
+			commit = "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
 			config = function()
 				local conform = require("conform")
 				conform.setup({
