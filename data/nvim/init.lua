@@ -523,6 +523,7 @@ require("copilot").setup({
 		proto = true,
 		python = true,
 		r = true,
+		sh = true,
 		sql = true,
 		toml = true,
 		typst = true,

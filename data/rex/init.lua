@@ -1,4 +1,3 @@
--- Migrated from ghostty
 rex.bind("alt+n", "pane.split", { direction = "right" })
 rex.bind("alt+m", "pane.split", { direction = "down" })
 rex.bind("alt+p", "pane.focus_next")
