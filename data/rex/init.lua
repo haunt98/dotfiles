@@ -1,0 +1,10 @@
+-- Migrated from ghostty
+rex.bind("alt+n", "pane.split", { direction = "right" })
+rex.bind("alt+m", "pane.split", { direction = "down" })
+rex.bind("alt+p", "pane.focus_next")
+rex.bind("alt+[", "client.tab.previous")
+rex.bind("alt+]", "client.tab.next")
+rex.bind("ctrl+shift+left", "client.tab.previous")
+rex.bind("ctrl+shift+right", "client.tab.next")
+rex.unbind("alt+left")
+rex.unbind("alt+right")

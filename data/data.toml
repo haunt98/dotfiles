@@ -46,6 +46,10 @@ external = "~/.config/ghostty/config"
 internal = "data/ghostty/catppuccin-mocha.conf"
 external = "~/.config/ghostty/catppuccin-mocha.conf"
 
+[[apps.rex.paths]]
+internal = "data/rex/init.lua"
+external = "~/.config/rex/init.lua"
+
 [[apps.fd.paths]]
 internal = "data/fd/ignore"
 external = "~/.ignore"
