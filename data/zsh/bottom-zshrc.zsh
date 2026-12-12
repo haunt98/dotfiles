@@ -145,7 +145,7 @@ fi
 
 # https://github.com/charmbracelet/glow
 if command -v glow &>/dev/null; then
-    alias gl="glow -p"
+    alias gl="glow"
 fi
 
 # https://github.com/grafana/k6
