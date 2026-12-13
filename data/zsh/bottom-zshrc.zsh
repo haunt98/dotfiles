@@ -143,9 +143,9 @@ if command -v glab &>/dev/null; then
     export GLAB_SEND_TELEMETRY=false
 fi
 
-# https://github.com/charmbracelet/glow
-if command -v glow &>/dev/null; then
-    alias gl="glow"
+# https://github.com/BIRSAx2/mdcat
+if command -v mdcat &>/dev/null; then
+    alias mdc="mdcat -p --toc"
 fi
 
 # https://github.com/grafana/k6
