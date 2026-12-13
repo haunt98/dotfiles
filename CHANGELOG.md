@@ -1,5 +1,63 @@
 # CHANGELOG
 
+## v1.2.2 (2026-12-14)
+
+### Others
+
+- chore(nvim): bump plugin versions (2026-12-14)
+
+- config(zsh): no need glow -p (2026-12-12)
+
+- config(nvim): bump commits (2026-12-11)
+
+- config(nvim): bump (2026-12-10)
+
+- config(nvim): bump (2026-12-08)
+
+- config: chore (2026-12-04)
+
+- config(rex): init (2026-12-04)
+
+- config(nvim): migrate to vim.pack (2026-12-04)
+
+- config(nvim): cleanup (2026-12-04)
+
+- config(nvim): bump commits (2026-12-04)
+
+- config(nvim): bump gitsigns.nvim and mini.nvim (2026-12-01)
+
+- config(ghostty): disable link-url (2026-12-01)
+
+- config(bat): add --sanitize=auto and --quiet-empty options (2026-11-29)
+
+- config(nvim): sync upstream (2026-11-28)
+
+- chore: rm rarely used git aliases (2026-11-26)
+
+- config(nvim): bump gitsigns, fzf-lua, mini.nvim to latest commit (2026-11-25)
+
+- config(ghostty+kitty+zed): reduce font size (2026-11-22)
+
+- config(nvim): bump gitsigns, fzf-lua, mini.nvim (2026-11-22)
+
+- config(ghostty+kitty): sync upstream catppuccin (2026-11-20)
+
+- config(zed): change font, theme, ai (2026-11-20)
+
+- chore: comment Keychain Access (2026-11-14)
+
+- config(nvim): bump gitsigns, fzf-lua, mini.nvim (2026-11-14)
+
+- config(fzf+fd): rework (2026-11-08)
+
+- config(zsh): nvim read only (2026-11-08)
+
+- config(nvim): bump gitsigns, fzf-lua, mini.nvim, plantuml-syntax (2026-11-08)
+
+### Build
+
+- chore(deps): bump github.com/bytedance/sonic from 1.15.5 to 1.16.0 (#146) (2026-12-09)
+
 ## v1.2.1 (2026-11-08)
 
 ### Fixed
