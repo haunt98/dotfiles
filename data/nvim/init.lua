@@ -128,14 +128,14 @@ vim.pack.add({
 
 	{ src = "https://github.com/tpope/vim-projectionist", version = "5ff7bf79a6ef741036d2038a226bcb5f8b1cd296" },
 
-	{ src = "https://github.com/ibhagwan/fzf-lua", version = "ab9617d6f61075aec53d648416d61aa9c0b1f8cf" },
+	{ src = "https://github.com/ibhagwan/fzf-lua", version = "95fc5ce26f6be47d54817574589f91c3306dbbe2" },
 
-	{ src = "https://github.com/nvim-mini/mini.nvim", version = "76b6d4f51eaa6c0ff9c6ca3e4495076f2cf98316" },
+	{ src = "https://github.com/nvim-mini/mini.nvim", version = "074335cd1d1877d67b4458c3b6a149bb606bfe75" },
 
 	-- Programming languages
 	{ src = "https://github.com/aklt/plantuml-syntax", version = "c14231d4f86645d9e8b291eae18bee5a7bc4a0fa" },
 
-	{ src = "https://github.com/stevearc/conform.nvim", version = "a4938f667f36de219b97becb363c6d2296150ef2" },
+	{ src = "https://github.com/stevearc/conform.nvim", version = "d016443b1275c990cb7b278777e1129ee403191f" },
 
 	{ src = "https://github.com/neovim/nvim-lspconfig", version = vim.version.range("2.*") },
 
