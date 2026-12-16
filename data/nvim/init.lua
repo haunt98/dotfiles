@@ -124,13 +124,13 @@ vim.pack.add({
 
 	{ src = "https://github.com/Saghen/blink.cmp", version = vim.version.range("1.*") },
 
-	{ src = "https://github.com/lewis6991/gitsigns.nvim", version = "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48" },
+	{ src = "https://github.com/lewis6991/gitsigns.nvim", version = "af9d944f1975414b5642cc189fb80af65f04d547" },
 
 	{ src = "https://github.com/tpope/vim-projectionist", version = "5ff7bf79a6ef741036d2038a226bcb5f8b1cd296" },
 
-	{ src = "https://github.com/ibhagwan/fzf-lua", version = "95fc5ce26f6be47d54817574589f91c3306dbbe2" },
+	{ src = "https://github.com/ibhagwan/fzf-lua", version = "eabc3960f3b6748f4d799ab7d5774538b5150f4c" },
 
-	{ src = "https://github.com/nvim-mini/mini.nvim", version = "074335cd1d1877d67b4458c3b6a149bb606bfe75" },
+	{ src = "https://github.com/nvim-mini/mini.nvim", version = "40384662369322a4f7dfa9323f91e8b0b17b33f0" },
 
 	-- Programming languages
 	{ src = "https://github.com/aklt/plantuml-syntax", version = "c14231d4f86645d9e8b291eae18bee5a7bc4a0fa" },
