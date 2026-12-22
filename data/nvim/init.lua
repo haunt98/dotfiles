@@ -119,7 +119,7 @@ vim.pack.add({
 	{
 		src = "https://github.com/catppuccin/nvim",
 		name = "catppuccin",
-		version = "df22a7035ee14966a4d3ed0af104d302d3c73a30",
+		version = "0fc09c2756ba025daca0ade5134665cadd78c5c9",
 	},
 
 	{ src = "https://github.com/Saghen/blink.cmp", version = vim.version.range("1.*") },
