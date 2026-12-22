@@ -28,7 +28,6 @@ git config --global alias.swc "switch -C"
 git config --global alias.tg "tag --sort=-version:refname"
 
 # Misc
-git config --global commit.verbose true
 git config --global core.excludesfile "~/.config/git/ignore"
 git config --global core.fsmonitor true
 git config --global core.untrackedCache true
@@ -52,6 +51,7 @@ git config --global rerere.autoupdate true
 git config --global rerere.enabled true
 git config --global status.submoduleSummary true
 git config --global submodule.recurse true
+git config --global transfer.connectivityCheck auto
 
 # https://github.com/dandavison/delta
 git config --global core.pager delta
