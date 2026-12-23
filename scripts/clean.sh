@@ -6,8 +6,10 @@
 # npm cache clean --force
 # truncate -s 0 ~/.local/state/nvim/lsp.log
 # truncate -s 0 ~/.local/state/nvim/nvim.log
+# rm -rf ~/.cache/pkg/tmp-*
 # rm -rf ~/.npm/_logs/*
 # rm -rf ~/.local/share/opencode/log/*
+# rm -rf ~/.local/share/nvim/copilot.lua/lsp/.copilot-lsp-archive-*.zip
 #
 # macOS
 # rm -rf ~/Library/Caches/gopls
