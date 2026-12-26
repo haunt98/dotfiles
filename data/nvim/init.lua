@@ -130,7 +130,7 @@ vim.pack.add({
 
 	{ src = "https://github.com/ibhagwan/fzf-lua", version = "eabc3960f3b6748f4d799ab7d5774538b5150f4c" },
 
-	{ src = "https://github.com/nvim-mini/mini.nvim", version = "0ba9b9911720938f22d7c0bbdd6fd116888f6ddd" },
+	{ src = "https://github.com/nvim-mini/mini.nvim", version = "017e1379c5a2670f4556de5354c2b8598976cb5e" },
 
 	-- Programming languages
 	{ src = "https://github.com/aklt/plantuml-syntax", version = "c14231d4f86645d9e8b291eae18bee5a7bc4a0fa" },
