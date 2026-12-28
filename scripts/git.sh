@@ -67,3 +67,7 @@ git config --global delta.features catppuccin-mocha
 git config --global delta.catppuccin-mocha.file-decoration-style none
 git config --global delta.catppuccin-mocha.hunk-header-decoration-style none
 git config --global delta.catppuccin-mocha.commit-decoration-style none
+
+# https://github.com/jqlang/jq
+git config --global diff.json.textconv "jq -S ."
+git config --global diff.json.cachetextconv true

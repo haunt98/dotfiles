@@ -2,6 +2,10 @@
 internal = "data/git/ignore"
 external = "~/.config/git/ignore"
 
+[[apps.git.paths]]
+internal = "data/git/attributes"
+external = "~/.config/git/attributes"
+
 [[apps.zsh.paths]]
 internal = "data/zsh/top-zshrc.zsh"
 external = "~/.config/zsh/top-zshrc.zsh"
